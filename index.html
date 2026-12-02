@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GoPasig!</title>
+    <meta name="theme-color" content="#b3131b">
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header id="hd"></header>
+        <main id="v"></main>
+        <nav>
+            <div id="nav"></div>
+        </nav>
+    </div>
+
+    <script src="with.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => navigator.serviceWorker.register("service-worker.js").catch(() => {}));
+        }
+    </script>
+</body>
+</html>

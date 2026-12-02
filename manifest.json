@@ -1,0 +1,11 @@
+{
+  "name": "GoPasig! Smart Tourism App",
+  "short_name": "GoPasig!",
+  "description": "Mobile-friendly tourism application for Pasig City",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7b1fa2",
+  "theme_color": "#b3131b"
+}
